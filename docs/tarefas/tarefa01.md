@@ -2,7 +2,7 @@
 - [x] Criar arquivo word na nuvem para a documentação do projeto
 - [x] Definir o nome do projeto
 - [x] Escrever uma introdução para o projeto
-- [ ] Escrever a motivação do projeto
+- [x] Escrever a motivação do projeto
 - [ ] Escrever quais são os objetivos para esse projeto
 - [ ] Escrever os requisitos funcionais e não funcionais
 - [ ] Escrever as regras de negocio do projeto
@@ -11,12 +11,12 @@
 ## Estado da tarefa
 - *Estado da tarefa: Em andamento*
 - *Responsavel pela tarefa: Valter Tertuliano*
-- *Prioridade da tarefa: 1*
+- *Prioridade da tarefa: 1:30*
 - *Data de inicio da tarefa: 23/11/2026*
 - *Horas trabalhada na tarefa: 1*
-- *Data da ultima atualização: 23/11/2026*
+- *Data da ultima atualização: 30/11/2026*
 - *Data de conclusão da tarefa:*
 - *Arquivos da tarefa: [
-    "arquivos": ["motoca/docs/tarefas/tarefa01.md"]
+    "arquivos": ["motoca/docs/tarefas/tarefa01.md", "motoca\docs\planejamento\Projeto - Motoca no Controle.pdf"]
     ]*
 - *Tarefas relacionadas:*
